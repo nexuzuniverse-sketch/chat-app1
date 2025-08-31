@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+button {
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #dc2626;
+}
+
